@@ -4,7 +4,11 @@
 
 Sometimes the last thing you need to finish an optical setup is a small clip with the right clearance. Catalog parts can be expensive, take weeks to arrive, or come in sizes that do not fit the space left on your table. Ordering a custom part for a single experiment can be hard to justify.
 
-This project shares **affordable, customizable alternatives for optical tables and breadboards**. We are starting with cable management and will add parts as new needs arise in the lab. Print an STL locally or modify a STEP model to fit your setup. The designs are available for noncommercial use under CC BY-NC-SA 4.0.
+This project shares **affordable, customizable alternatives for optical tables and breadboards**. The collection starts with magnetic cable clips and drop-in FC adapter holders. More parts will follow as new needs arise in the lab. Print an STL locally or modify a STEP model to fit your setup. The designs are available for noncommercial use under CC BY-NC-SA 4.0.
+
+[001 Magnetic cable clips](#model-001) · [002 FC adapter holders](#model-002)
+
+<a id="model-001"></a>
 
 ## 001 · Magnetic cable clip
 
@@ -30,6 +34,26 @@ Lift the clip, reroute your cables and set it back down. Two disc magnets sit on
 | Large | 10.13 × 8.52 mm | [STL](models/001-magnetic-cable-clip/large/large.stl) | [STEP](models/001-magnetic-cable-clip/large/large.step) |
 
 [See magnet pocket dimensions, print orientation and assembly instructions →](models/001-magnetic-cable-clip/README.md)
+
+<a id="model-002"></a>
+
+## 002 · Drop-in FC fiber adapter holders
+
+Bolt the holder to an optical table and lower a square-flange Seikoh Giken FC adapter into the open slot. To swap a fiber connector, lift the adapter out, change the connection and drop it back in. The base stays in place, keeping the table organized. The dual holder lets you lift either adapter independently.
+
+> [!IMPORTANT]
+> **Check the flange before printing.** FC adapter dimensions vary by manufacturer. Compare the central square flange with the Seikoh Giken reference size of **15 × 15 × 4 mm** (length × width × thickness). We recommend a stiff filament such as **PETG-CF**.
+
+| Single holder | Dual holder | Optical table setup |
+|:---:|:---:|:---:|
+| ![FC adapter with a fiber connected](models/002-fc-adapter-holder/docs/single.jpg) | ![One adapter seated beside an empty slot](models/002-fc-adapter-holder/docs/dual.jpg) | ![FC holders mounted on an optical table](models/002-fc-adapter-holder/docs/routing.jpg) |
+
+| Model | Overall size (mm) | Print | Modify |
+|---|---|---|---|
+| Single | 25 × 20 × 18 | [STL](models/002-fc-adapter-holder/single/fc-holder-single.stl) | [STEP](models/002-fc-adapter-holder/single/fc-holder-single.step) |
+| Dual | 25 × 39.2 × 18 | [STL](models/002-fc-adapter-holder/dual/fc-holder-dual.stl) | [STEP](models/002-fc-adapter-holder/dual/fc-holder-dual.step) |
+
+[Check flange dimensions, mounting holes and print instructions →](models/002-fc-adapter-holder/README.md)
 
 ## What should we build next?
 
