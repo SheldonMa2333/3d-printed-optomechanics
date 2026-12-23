@@ -4,7 +4,15 @@
 
 Keep patch cords and signal cables clear of the working area on a magnetic optical table. Two recessed magnets hold each clip over the cable. Lift the clip to change the route without threading a connector through a closed loop or using a tapped hole.
 
-**Magnets** — Glue two disc magnets into the underside of each clip. Use **5 mm diameter × 3 mm thick** magnets for the small (standard) clip and **8 mm diameter × 4 mm thick** magnets for the large clip.
+> [!IMPORTANT]
+> **Use only on optical tables with a magnetic steel surface.** The magnets will not hold on aluminum tables. Test the surface with a magnet before printing.
+
+- **Small (standard)** fits 0.9 mm diameter loose-tube optical fibers and thin cables.
+- **Large** fits a range of power cords. Allow clearance in the channel to avoid pinching the cable.
+
+**Magnets** — We recommend two neodymium (NdFeB) disc magnets per clip. Use **9406 adhesive** to bond them into the underside pockets. Choose **5 mm diameter × 3 mm thick** magnets for the small clip and **8 mm diameter × 4 mm thick** magnets for the large clip.
+
+**Material** — We recommend **PETG**. **PLA** is also suitable for temporary use. The clips in the photos were printed in **PETG-CF**.
 
 | Cable routing | Underside |
 |:---:|:---:|
@@ -31,9 +39,9 @@ Dimensions in millimetres, rounded from the CAD models. The underside faces up i
 1. Check that a magnet sticks to your work surface. Measure the cable jacket and leave clearance in both channel dimensions.
 2. Import the STL in millimetres at 100%. For a first test, put the flat circular top on the print bed with the channel and pockets facing up. Inspect the sliced layers before printing.
 3. Print one sample. Test-fit the two magnets specified above before gluing them in. Allow for print tolerance and adhesive. Secure both magnets flush with or slightly below the contact surface.
-4. Check fit on a spare cable. The clip should sit flat without pressing on the jacket. For fiber patch cords, follow the cable maker’s minimum bend radius.
+4. Check fit on a spare cable. The clip should sit flat without pressing on the jacket. For optical fibers, follow the cable maker’s minimum bend radius.
 
-The table gives pocket dimensions. Use the magnet sizes listed above when ordering. Fit and holding force depend on print tolerances, magnets and the table surface. These clips are intended for routing jacketed cables only.
+The table gives pocket dimensions. Use the magnet sizes listed above when ordering. Fit and holding force depend on print tolerances, magnets and the table surface.
 
 ## Share a build
 

@@ -8,9 +8,17 @@ This project shares **affordable, customizable alternatives for optical tables a
 
 ## 001 · Magnetic cable clip
 
-Lift the clip, reroute your cables and set it back down. Two disc magnets sit on either side of an open channel, so you can move cables without unplugging connectors or using a tapped hole. Check that your table surface attracts magnets.
+Lift the clip, reroute your cables and set it back down. Two disc magnets sit on either side of an open channel, so you can move cables without unplugging connectors or using a tapped hole.
 
-**Magnets** — Glue two disc magnets into the underside of each clip. Use **5 mm diameter × 3 mm thick** magnets for the small (standard) clip and **8 mm diameter × 4 mm thick** magnets for the large clip.
+> [!IMPORTANT]
+> **Use only on optical tables with a magnetic steel surface.** The magnets will not hold on aluminum tables. Test the surface with a magnet before printing.
+
+- **Small (standard)** fits 0.9 mm diameter loose-tube optical fibers and thin cables.
+- **Large** fits a range of power cords. Allow clearance in the channel to avoid pinching the cable.
+
+**Magnets** — We recommend two neodymium (NdFeB) disc magnets per clip. Use **9406 adhesive** to bond them into the underside pockets. Choose **5 mm diameter × 3 mm thick** magnets for the small clip and **8 mm diameter × 4 mm thick** magnets for the large clip.
+
+**Material** — We recommend **PETG**. **PLA** is also suitable for temporary use. The clips in the photos were printed in **PETG-CF**.
 
 | Standard and large | In use | Magnet pockets and channel |
 |:---:|:---:|:---:|
