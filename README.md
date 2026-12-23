@@ -1,41 +1,32 @@
-# Magnetic cable clips for optical tables
+# 3D-Printed Optomechanics
 
-[简体中文](README.zh-CN.md) · [Standard](standard/standard.stl) · [Large](large/large.stl) · [CC BY-NC-SA 4.0](LICENSE)
+**[光学结构件 3D 打印平替计划 · 中文介绍](README.zh-CN.md)** · [Model library](models/) · [Request a part](https://github.com/SheldonMa2333/3d-printed-optomechanics/issues/new)
 
-Keep patch cords and signal cables clear of the working area on a magnetic optical table. Two recessed magnets hold each clip over the cable. Lift the clip to change the route without threading a connector through a closed loop or using a tapped hole.
+Sometimes the last thing you need to finish an optical setup is a small clip with the right clearance. Catalog parts can be expensive, take weeks to arrive, or come in sizes that do not fit the space left on your table. Ordering a custom part for a single experiment can be hard to justify.
 
-![Underside CAD views at the same scale. The standard clip is teal and the large clip is amber. Each has an open channel between two magnet pockets.](docs/overview.png)
+This project shares **affordable, customizable alternatives for optical tables and breadboards**. We are starting with cable management and will add parts as new needs arise in the lab. Print an STL locally or modify a STEP model to fit your setup. The designs are available for noncommercial use under CC BY-NC-SA 4.0.
 
-## Choose a size
+## 001 · Magnetic cable clip
 
-Dimensions in millimetres, rounded from the CAD models. The underside faces up in the illustration.
+Lift the clip, reroute your cables and set it back down. Two disc magnets sit on either side of an open channel, so you can move cables without unplugging connectors or using a tapped hole. Check that your table surface attracts magnets.
 
-| Model | Body Ø × height | Channel width × depth | Two magnet pockets, each Ø × depth | Pocket centre spacing |
-|---|---:|---:|---:|---:|
-| Standard | 22.00 × 12.70 | 6.37 × 6.60 | 5.10 × 3.20 | 14.00 |
-| Large | 34.98 × 16.38 | 10.13 × 8.52 | 8.11 × 4.13 | 22.26 |
+**Magnets** — Glue two disc magnets into the underside of each clip. Use **5 mm diameter × 3 mm thick** magnets for the small (standard) clip and **8 mm diameter × 4 mm thick** magnets for the large clip.
 
-| Size | Print | Exchange CAD |
-|---|---|---|
-| Standard | [STL](standard/standard.stl) | [STEP](standard/standard.step) |
-| Large | [STL](large/large.stl) | [STEP](large/large.step) |
+| Standard and large | In use | Magnet pockets and channel |
+|:---:|:---:|:---:|
+| ![Two clip sizes side by side](models/001-magnetic-cable-clip/docs/sizes.png) | ![Clip routing two cables](models/001-magnetic-cable-clip/docs/routing.jpg) | ![Two disc magnets underneath the clip](models/001-magnetic-cable-clip/docs/magnets.jpg) |
 
-## Build and fit
+| Size | Channel width × depth | Print | Modify |
+|---|---|---|---|
+| Standard | 6.37 × 6.60 mm | [STL](models/001-magnetic-cable-clip/standard/standard.stl) | [STEP](models/001-magnetic-cable-clip/standard/standard.step) |
+| Large | 10.13 × 8.52 mm | [STL](models/001-magnetic-cable-clip/large/large.stl) | [STEP](models/001-magnetic-cable-clip/large/large.step) |
 
-1. Check that a magnet sticks to your work surface. Measure the cable jacket and leave clearance in both channel dimensions.
-2. Import the STL in millimetres at 100%. For a first test, put the flat circular top on the print bed with the channel and pockets facing up. Inspect the sliced layers before printing.
-3. Print one sample. Measure the finished pockets before choosing two disc magnets. Allow for print tolerance and adhesive. Secure both magnets flush with or slightly below the contact surface.
-4. Check fit on a spare cable. The clip should sit flat without pressing on the jacket. For fiber patch cords, follow the cable maker’s minimum bend radius.
+[See magnet pocket dimensions, print orientation and assembly instructions →](models/001-magnetic-cable-clip/README.md)
 
-The table gives nominal cavity sizes, not tested magnet specifications or cable ratings. Holding force and print tolerances have not been measured. These clips are intended for routing jacketed cables only.
+## What should we build next?
 
-## Share a build
-
-In a GitHub issue, include the size, material, measured pocket diameter, magnet dimensions and a photo of the fit. Please remove identifying details from lab photos.
+If a standard part is too costly, takes too long to arrive or needs a different mounting pattern, [open an issue](https://github.com/SheldonMa2333/3d-printed-optomechanics/issues/new). Include the object you want to mount, its critical dimensions and the mounting surface. A sketch is welcome. If you have printed a part, tell us which material you used and how it fit.
 
 ## License
 
-The models, illustrations and documentation are shared under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Credit the creator and project, link the source and license, and indicate changes. Use is limited to noncommercial purposes. Share adaptations under the same terms. For commercial use, request separate permission from the rights holder.
-
-Suggested credit: “Magnetic cable clips for optical tables” by the magnetic-optical-table-clips project contributors, CC BY-NC-SA 4.0. Include the repository URL and describe any changes.
-
+[CC BY-NC-SA 4.0](LICENSE). Credit the creator, link the project and license, and indicate changes. Share adaptations under the same terms. Commercial use requires separate permission.
